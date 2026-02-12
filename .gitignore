@@ -1,0 +1,10 @@
+*.tar.gz
+*.mp4
+*.avi
+*.log
+__pycache__/
+*.pt
+*.pth
+recordings/
+datasets/
+outputs/
